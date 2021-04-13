@@ -38,8 +38,9 @@
 
 This command indicates the interval of VCOM and data output. When setting the vertical back porch, the total blanking will be kept (20 Hsync).  
 
-**VBD[1:0]:** Border data selection  
-KWR mode (KW/R=0)
+&ensp; **VBD[1:0]:** Border data selection  
+&ensp; KWR mode (KW/R=0)
+<div align="center">
 <table>
   <tr>
     <th align="center">DDX[0]</th>
@@ -81,8 +82,10 @@ KWR mode (KW/R=0)
     <td align="center">Floating</td>
   </tr>
 </table> 
+</div>
  
 KW mode (KW/R=1)
+<div align="center">
 <table>
   <tr>
     <th align="center">DDX[0]</th>
@@ -124,3 +127,4 @@ KW mode (KW/R=1)
     <td align="center">Floating</td>
   </tr>
 </table> 
+</div>
