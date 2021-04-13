@@ -222,7 +222,7 @@ This command indicates the interval of VCOM and data output. When setting the ve
 </div>
 
 
-&ensp; Under KWR mode (KW/R=0):  
+&ensp; Under KW mode (KW/R=1):  
 &ensp; &ensp; DDX[1]=0 is for KW mode with NEW/OLD.  
 &ensp; &ensp; DDX[1]=1 is for KW mode without NEW/OLD,
 
