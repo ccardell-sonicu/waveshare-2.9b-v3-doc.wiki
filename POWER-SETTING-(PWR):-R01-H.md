@@ -78,7 +78,6 @@
     <td align="center">03H</td>
   </tr>
 </table>
-</div>
 
 **RES[1:0]**: Display Resolution setting (source x gate)  
 &ensp; 00b: 96x230 (Default) Active source channels: S0 ~ S95. Active gate channels: G0 ~ G229.   
