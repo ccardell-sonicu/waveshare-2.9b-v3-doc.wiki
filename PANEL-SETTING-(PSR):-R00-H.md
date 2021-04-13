@@ -8,7 +8,9 @@
 &ensp; 01b: 96x252 Active source channels: S0 ~ S95. Active gate channels: G0 ~ G251.  
 &ensp; 10b: 128x296 Active source channels: S0 ~ S127. Active gate channels: G0 ~ G295.  
 &ensp; 11b: 160x296 Active source channels: S0 ~ S159. Active gate channels: G0 ~ G295.  
-  
+ 
+![](images/R00_PSR.png?raw=true)
+
 REG: LUT selection  
 &ensp; **0: LUT from OTP. (Default)**  
 &ensp; 1: LUT from register. 
