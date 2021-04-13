@@ -90,13 +90,17 @@
 **0 : VCOMH=VDH+VCOM_DC, VCOML=VDL+VCOM_DC. (Default)**  
 1 : VCOMH=VGH, VCOML=VGL  
 
-**VGHL_LV[1:0]:** VGH / VGL Voltage Level selection.
-
+**VGHL_LV[1:0]:** VGH / VGL Voltage Level selection.  
+![](https://github.com/ccardell-sonicu/waveshare-2.9b-v3-doc/blob/master/images/R01_PWR_1.png)
 
 **VDH[5:0]:** Internal VDH power selection for B/W pixel. **(Default value: 100110b)**
+![](https://github.com/ccardell-sonicu/waveshare-2.9b-v3-doc/blob/master/images/R01_PWR_2.png)
 
 
 **VDL[5:0]:** Internal VDL power selection for B/W pixel. **(Default value: 100110b)**
+![](https://github.com/ccardell-sonicu/waveshare-2.9b-v3-doc/blob/master/images/R01_PWR_3_1.png)
+![](https://github.com/ccardell-sonicu/waveshare-2.9b-v3-doc/blob/master/images/R01_PWR_3_2.png)
 
 
 **VDHR[5:0]:** Internal VDHR power selection for Red pixel. **(Default value: 000011b)**
+![](https://github.com/ccardell-sonicu/waveshare-2.9b-v3-doc/blob/master/images/R01_PWR_4.png)
