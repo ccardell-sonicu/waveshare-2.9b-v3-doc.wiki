@@ -185,7 +185,7 @@ This command indicates the interval of VCOM and data output. When setting the ve
     <th align="center">LUT</th>
   </tr>
   <tr>
-    <td rowspan="4" align="center">00</td>
+    <td rowspan="4" align="center">10</td>
     <td align="center">00</td>
     <td align="center">LUTW</td>
   </tr>
@@ -202,7 +202,7 @@ This command indicates the interval of VCOM and data output. When setting the ve
     <td align="center">LUTR</td>
   </tr>
 <tr>
-    <td rowspan="4" align="center">01 (Default)</td>
+    <td rowspan="4" align="center">11</td>
     <td align="center">00</td>
     <td align="center">LUTB</td>
   </tr>
@@ -217,6 +217,81 @@ This command indicates the interval of VCOM and data output. When setting the ve
   <tr>
     <td align="center">11</td>
     <td align="center">LUTR</td>
+  </tr>
+</table> 
+</div>
+
+
+&ensp; Under KWR mode (KW/R=0):  
+&ensp; &ensp; DDX[1]=0 is for KW mode with NEW/OLD.  
+&ensp; &ensp; DDX[1]=1 is for KW mode without NEW/OLD,
+
+<div align="center">
+<table>
+  <tr>
+    <th align="center">DDX[1:0]</th>
+    <th align="center">Data {NEW, OLD}</th>
+    <th align="center">LUT</th>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">00</td>
+    <td align="center">00</td>
+    <td align="center">LUTWW (0→0)</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTBW (1→0)</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTWB (0→1)</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">LUTBB (1→1)</td>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">01 (Default)</td>
+    <td align="center">00</td>
+    <td align="center">LUTBB (0→0)</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTWB (1→0)</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTBW (0→1)</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">LUTWW (1→1)</td>
+  </tr>
+</table> 
+
+<table>
+  <tr>
+    <th align="center">DDX[1:0]</th>
+    <th align="center">Data {NEW}</th>
+    <th align="center">LUT</th>
+  </tr>
+  <tr>
+    <td rowspan="2" align="center">10</td>
+    <td align="center">0</td>
+    <td align="center">LUTBW (1→0)</td>
+  </tr>
+  <tr>
+    <td align="center">1</td>
+    <td align="center">LUTWB (0→1)</td>
+  </tr>
+  <tr>
+    <td rowspan="2" align="center">11 (Default)</td>
+    <td align="center">0</td>
+    <td align="center">LUTWB (1→0)</td>
+  </tr>
+  <tr>
+    <td align="center">1</td>
+    <td align="center">LUTBW (0→1)</td>
   </tr>
 </table> 
 </div>
