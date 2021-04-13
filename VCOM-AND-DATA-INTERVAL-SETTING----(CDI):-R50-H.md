@@ -84,7 +84,7 @@ This command indicates the interval of VCOM and data output. When setting the ve
 </table> 
 </div>
  
-KW mode (KW/R=1)
+&ensp; KW mode (KW/R=1)
 <div align="center">
 <table>
   <tr>
@@ -125,6 +125,98 @@ KW mode (KW/R=1)
   <tr>
     <td align="center">11</td>
     <td align="center">Floating</td>
+  </tr>
+</table> 
+</div>
+
+
+**DDX[1:0]: Data polarity**.  
+&ensp; Under KWR mode (KW/R=0):  
+&ensp; &ensp; DDX[1] is for RED data.  
+&ensp; &ensp; DDX[0] is for B/W data,
+
+<div align="center">
+<table>
+  <tr>
+    <th align="center">DDX[1:0]</th>
+    <th align="center">Data {Red, B/W}</th>
+    <th align="center">LUT</th>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">00</td>
+    <td align="center">00</td>
+    <td align="center">LUTW</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTB</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTR</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">LUTR</td>
+  </tr>
+<tr>
+    <td rowspan="4" align="center">01 (Default)</td>
+    <td align="center">00</td>
+    <td align="center">LUTB</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTW</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTR</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">LUTR</td>
+  </tr>
+</table> 
+
+<table>
+  <tr>
+    <th align="center">DDX[1:0]</th>
+    <th align="center">Data {Red, B/W}</th>
+    <th align="center">LUT</th>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">00</td>
+    <td align="center">00</td>
+    <td align="center">LUTW</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTB</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTR</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">LUTR</td>
+  </tr>
+<tr>
+    <td rowspan="4" align="center">01 (Default)</td>
+    <td align="center">00</td>
+    <td align="center">LUTB</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTW</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTR</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">LUTR</td>
   </tr>
 </table> 
 </div>
