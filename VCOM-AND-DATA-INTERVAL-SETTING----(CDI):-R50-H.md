@@ -109,15 +109,15 @@ KW mode (KW/R=1)
 <tr>
     <td rowspan="4" align="center">1 (Default)</td>
     <td align="center">00</td>
-    <td align="center">LUTB</td>
+    <td align="center">Floating</td>
   </tr>
   <tr>
     <td align="center">01</td>
-    <td align="center">LUTW</td>
+    <td align="center">LUTWB (0→1)</td>
   </tr>
   <tr>
     <td align="center">10</td>
-    <td align="center">LUTR</td>
+    <td align="center">LUTBW (1→0)</td>
   </tr>  
   <tr>
     <td align="center">11</td>
