@@ -1,1 +1,126 @@
-j
+<table>
+  <tr>
+    <th align="center">Action</th>
+    <th align="center">W/R</th>
+    <th align="center">C/D</th>
+    <th align="center">D7</th>
+    <th align="center">D6</th>
+    <th align="center">D5</th>
+    <th align="center">D4</th>
+    <th align="center">D3</th>
+    <th align="center">D2</th>
+    <th align="center">D1</th>
+    <th align="center">D0</th>
+  </tr>
+  <tr>
+    <td rowspan="2" align="center">Set Interval between VCOM and Data</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">50H</td>
+  </tr>
+  <tr>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td colspan="2" align="center">VBD[1:0]</td>
+    <td colspan="2" align="center">DDX[1:0]</td>
+    <td colspan="4" align="center">CDI[3:0]</td>
+    <td align="center">D7H</td>
+  </tr>
+</table> 
+
+This command indicates the interval of VCOM and data output. When setting the vertical back porch, the total blanking will be kept (20 Hsync).  
+
+**VBD[1:0]:** Border data selection  
+KWR mode (KW/R=0)
+<table>
+  <tr>
+    <th align="center">DDX[0]</th>
+    <th align="center">VBD[1:0]</th>
+    <th align="center">LUT</th>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">0</td>
+    <td align="center">00</td>
+    <td align="center">Floating</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTR</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTW</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">LUTB</td>
+  </tr>
+<tr>
+    <td rowspan="4" align="center">1 (Default)</td>
+    <td align="center">00</td>
+    <td align="center">LUTB</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTW</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTR</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">Floating</td>
+  </tr>
+</table> 
+ 
+KW mode (KW/R=1)
+<table>
+  <tr>
+    <th align="center">DDX[0]</th>
+    <th align="center">VBD[1:0]</th>
+    <th align="center">LUT</th>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">0</td>
+    <td align="center">00</td>
+    <td align="center">Floating</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTBW (1→0)</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTWB (0→1)</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">Floating</td>
+  </tr>
+<tr>
+    <td rowspan="4" align="center">1 (Default)</td>
+    <td align="center">00</td>
+    <td align="center">LUTB</td>
+  </tr>
+  <tr>
+    <td align="center">01</td>
+    <td align="center">LUTW</td>
+  </tr>
+  <tr>
+    <td align="center">10</td>
+    <td align="center">LUTR</td>
+  </tr>  
+  <tr>
+    <td align="center">11</td>
+    <td align="center">Floating</td>
+  </tr>
+</table> 
