@@ -9,7 +9,7 @@
 &ensp; 10b: 128x296 Active source channels: S0 ~ S127. Active gate channels: G0 ~ G295.  
 &ensp; 11b: 160x296 Active source channels: S0 ~ S159. Active gate channels: G0 ~ G295.  
  
-![](images/R00_PSR_1.png?raw=true)
+![](https://github.com/ccardell-sonicu/waveshare-2.9b-v3-doc/blob/master/images/R00_PSR_1.png)
 
 REG: LUT selection  
 &ensp; **0: LUT from OTP. (Default)**  
