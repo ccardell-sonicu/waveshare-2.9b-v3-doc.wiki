@@ -12,7 +12,6 @@
     <th align="center">D2</th>
     <th align="center">D1</th>
     <th align="center">D0</th>
-    <th align="center"></th>
   </tr>
   <tr>
     <td rowspan="6" align="center">Selecting Internal/External Power</td>
