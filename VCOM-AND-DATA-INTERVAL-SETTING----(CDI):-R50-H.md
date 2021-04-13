@@ -187,36 +187,36 @@ This command indicates the interval of VCOM and data output. When setting the ve
   <tr>
     <td rowspan="4" align="center">10</td>
     <td align="center">00</td>
-    <td align="center">LUTW</td>
+    <td align="center">LUTR</td>
   </tr>
   <tr>
     <td align="center">01</td>
-    <td align="center">LUTB</td>
+    <td align="center">LUTR</td>
   </tr>
   <tr>
     <td align="center">10</td>
-    <td align="center">LUTR</td>
+    <td align="center">LUTW</td>
   </tr>  
   <tr>
     <td align="center">11</td>
-    <td align="center">LUTR</td>
+    <td align="center">LUTB</td>
   </tr>
 <tr>
     <td rowspan="4" align="center">11</td>
     <td align="center">00</td>
-    <td align="center">LUTB</td>
+    <td align="center">LUTR</td>
   </tr>
   <tr>
     <td align="center">01</td>
-    <td align="center">LUTW</td>
+    <td align="center">LUTR</td>
   </tr>
   <tr>
     <td align="center">10</td>
-    <td align="center">LUTR</td>
+    <td align="center">LUTB</td>
   </tr>  
   <tr>
     <td align="center">11</td>
-    <td align="center">LUTR</td>
+    <td align="center">LUTW</td>
   </tr>
 </table> 
 </div>
@@ -295,3 +295,5 @@ This command indicates the interval of VCOM and data output. When setting the ve
   </tr>
 </table> 
 </div>
+
+![](https://github.com/ccardell-sonicu/waveshare-2.9b-v3-doc/blob/master/images/R50_CDI_1.png)
