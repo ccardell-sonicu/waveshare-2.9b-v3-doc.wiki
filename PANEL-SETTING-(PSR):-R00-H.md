@@ -1,7 +1,45 @@
-| Action             |   W/R  |  C/D  |   D7  |  D6   |  D5   |  D4   |  D3   |  D2   |  D1   |  D0   |     |
-| :----:             |  :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |:---:|
-| Setting the panel  |    0   |   0   |   0   |   0   |   0   |   0   |   0   |   0   |   0   |   0   | 00H |
-|                    |    0   |   1   | RES1  |  RES0 |  REG  |  KW/R |   UD  |  SHL  | SHD_N | RST_N | 0FH |
+<table>
+  <tr>
+    <th align="center">Action</th>
+    <th align="center">W/R</th>
+    <th align="center">C/D</th>
+    <th align="center">D7</th>
+    <th align="center">D6</th>
+    <th align="center">D5</th>
+    <th align="center">D4</th>
+    <th align="center">D3</th>
+    <th align="center">D2</th>
+    <th align="center">D1</th>
+    <th align="center">D0</th>
+  </tr>
+  <tr>
+    <td rowspan="2" align="center">Selecting Internal/External Power</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">00H</td>
+  </tr>
+  <tr>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">RES1</td>
+    <td align="center">RES0</td>
+    <td align="center">REG</td>
+    <td align="center">KW/R</td>
+    <td align="center">UD</td>
+    <td align="center">SHL</td>
+    <td align="center">SHD_N</td>
+    <td align="center">RST_N</td>
+    <td align="center">0FH</td>
+  </tr>
+</table>
 
 **RES[1:0]**: Display Resolution setting (source x gate)  
 &ensp; 00b: 96x230 (Default) Active source channels: S0 ~ S95. Active gate channels: G0 ~ G229.   
