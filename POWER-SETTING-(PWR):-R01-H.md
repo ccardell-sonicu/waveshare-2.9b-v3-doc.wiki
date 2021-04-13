@@ -1,8 +1,84 @@
-| Action                             |  W/R  |  C/D  |   D7  |  D6   |  D5   |  D4   |  D3   |  D2   |  D1    |  D0    |     |  
-| :----:                             | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:  | :---:  |:---:|  
-| Selecting Internal/External Power  |   0   |   0   |   0   |   0   |   0   |   0   |   0   |   0   |   0    |   1    | 01H |  
-|                                    |   0   |   1   |   -   |   -   |   -   |   -   |   -   |   -   | VDS_EN | VDG_EN | 03H |
 
+<table>
+  <tr>
+    <th align="center">Action</th>
+    <th align="center">W/R</th>
+    <th align="center">C/D</th>
+    <th align="center">D7</th>
+    <th align="center">D6</th>
+    <th align="center">D5</th>
+    <th align="center">D4</th>
+    <th align="center">D3</th>
+    <th align="center">D2</th>
+    <th align="center">D1</th>
+    <th align="center">D0</th>
+    <th align="center"></th>
+  </tr>
+  <tr>
+    <td rowspan="6" align="center">Selecting Internal/External Power</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">01H</td>
+  </tr>
+  <tr>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">VDS_EN</td>
+    <td align="center">VDG_EN</td>
+    <td align="center">03H</td>
+  </tr>
+  <tr>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td align="center">VCOM_HV</td>
+    <td colspan="2" align="center">VGHL_LV[1:0]</td>
+    <td align="center">00H</td>
+  </tr>
+  <tr>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td colspan="6" align="center">VDH[5:0]</td>
+    <td align="center">26H</td>
+  </tr>
+  <tr>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td colspan="6" align="center">VDL[5:0]</td>
+    <td align="center">26H</td>
+  </tr>
+  <tr>
+    <td align="center">0</td>
+    <td align="center">1</td>
+    <td align="center">-</td>
+    <td align="center">-</td>
+    <td colspan="6" align="center">VDHR[5:0]</td>
+    <td align="center">03H</td>
+  </tr>
+</table>
+</div>
 
 **RES[1:0]**: Display Resolution setting (source x gate)  
 &ensp; 00b: 96x230 (Default) Active source channels: S0 ~ S95. Active gate channels: G0 ~ G229.   
