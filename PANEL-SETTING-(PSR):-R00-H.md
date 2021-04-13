@@ -63,7 +63,7 @@ UD: Gate Scan Direction maximum resolution active resolution
 
 SHL: Source Shift Direction  
 &ensp; 0: Shift left. First data to Last data: Sn-1 ? Sn-2 ? Sn-3 ? ... ? S0  
-&ensp; **1: Shift right. (Default)** First data to Last data: S0 →S1 → S2 → ... ... . → Sn-1  
+&ensp; **1: Shift right. (Default)** First data to Last data: S0 → S1 → S2 → ... ... . → Sn-1  
 
 SHD_N: Booster Switch  
 &ensp; 0: Booster OFF  
