@@ -79,5 +79,24 @@
 </table>
 
 **VDS_EN**: Source power selection  
-&ensp; 0 : External source power from VDH/VDL/VDHR pins.   
-&ensp; **1 : Internal DC/DC function for generating VDH/VDL/VDHR. (Default).**   
+&ensp; 0: External source power from VDH/VDL/VDHR pins.   
+&ensp; **1: Internal DC/DC function for generating VDH/VDL/VDHR. (Default).**   
+
+**VDG_EN**: Gate power selection  
+0 : External gate power from VGH/VGL pins  
+**1 : Internal DC/DC function for generating VGH/VGL. (Default)**  
+
+**VCOM_HV**: VCOM Voltage Level  
+**0 : VCOMH=VDH+VCOM_DC, VCOML=VDL+VCOM_DC. (Default)**  
+1 : VCOMH=VGH, VCOML=VGL  
+
+**VGHL_LV[1:0]:** VGH / VGL Voltage Level selection.
+
+
+**VDH[5:0]:** Internal VDH power selection for B/W pixel. **(Default value: 100110b)**
+
+
+**VDL[5:0]:** Internal VDL power selection for B/W pixel. **(Default value: 100110b)**
+
+
+**VDHR[5:0]:** Internal VDHR power selection for Red pixel. **(Default value: 000011b)**
